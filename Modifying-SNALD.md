@@ -1,6 +1,6 @@
 ## Prerequisites
 
-* You must be able to [build SNALD.](Building SNALD)
+* You must be able to [build SNALD.](Building-SNALD)
 * You must have basic programming knowledge, and basic competency in the Godot editor.
 * You should have [TrenchBroom](https://trenchbroom.github.io/) installed on your computer.
 * If you use Windows, you need to enable the Windows Subsystem for Linux. SNALD is developed on a Linux system, so all of our build tools primarily target Linux.
