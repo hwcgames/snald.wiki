@@ -1,6 +1,21 @@
 ## Prerequisites
 You need to have Godot installed. SNALD should, in theory, work on most Godot 3 versions, but the game is guaranteed to work on version 3.4.1.
 
+You also need to install Git to download and maintain a local copy of the SNALD source code.
+
+## Obtaining a copy of SNALD's source code
+
+* Choose a directory on your system where the SNALD source code should reside.
+  * Something like `~/Documents/Code` on Linux or MacOS, or `C:\Users\You\Documents\Code` on Windows.
+* Open your system's terminal.
+  * On windows, press Win+R and type `cmd`. If you have WSL enabled, you may also use that.
+  * On any other system, the terminal is an application called Terminal, Konsole, XTerm, etc.
+* In your system's terminal, type `cd`, followed by a space and the path to the directory you chose, then hit the "enter" or "return" key.
+  * `cd ~/Documents/Code`
+  * `cd C:\Users\You\Documents\Code`
+* Type `git clone https://github.com/hwcgames/snald` and hit "enter"
+* SNALD's source code should now exist in the directory you chose.
+
 ## Building using a POSIX shell. (MacOS, Linux, etc.)
 These instructions mirror the build script `build.sh`.
 * Create a build directory, save it as an environment variable for future steps
