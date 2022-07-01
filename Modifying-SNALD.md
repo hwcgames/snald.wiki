@@ -1,6 +1,6 @@
 ## Prerequisites
 
-* You must be able to [build SNALD.](Building-SNALD.md)
+* You must be able to [build SNALD.](Building SNALD)
 * You must have basic programming knowledge, and basic competency in the Godot editor.
 * You should have [TrenchBroom](https://trenchbroom.github.io/) installed on your computer.
 * If you use Windows, you need to enable the Windows Subsystem for Linux. SNALD is developed on a Linux system, so all of our build tools primarily target Linux.
@@ -55,4 +55,4 @@ More specific modding tips are out-of-scope for this document, but I'll demonstr
 6. Run `bash patch.sh upstream/main main` to generate a mod file.
    * You should probably replace `upstream/main` with the version of the game your fork is based on, like `upstream/0.0.15`. This will prevent issues where your mod package would unnecessarily include old assets.
 7. Your mod should be present at `./build/diff/update.zip`, and can be loaded by placing it in the mods folder of a stock SNALD installation.
-   * Alternatively, you could build a full distribution of your game using the instructions for [Building SNALD](Building-SNALD.md).
+   * Alternatively, you could build a full distribution of your game using the instructions for [[Building SNALD]].
